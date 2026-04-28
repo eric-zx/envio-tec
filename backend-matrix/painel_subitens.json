@@ -1,0 +1,34 @@
+{
+    "valores": {
+        "DF": {
+            "travas": "566",
+            "fontes": "030"
+        },
+        "RO": {
+            "travas": "0150",
+            "fontes": "030"
+        },
+        "PB": {
+            "travas": "015",
+            "fontes": "030"
+        },
+        "AP": {
+            "travas": "015",
+            "fontes": "030"
+        },
+        "TO": {
+            "travas": "015",
+            "fontes": "030"
+        },
+        "AL": {
+            "travas": "015",
+            "fontes": "030"
+        },
+        "PRODUÇÃO": {
+            "travas": "015",
+            "fontes": "030"
+        }
+    },
+    "observacoes": "teste",
+    "data_atualizacao": "2026-04-22"
+}
